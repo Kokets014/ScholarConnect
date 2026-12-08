@@ -1,0 +1,6 @@
+@ScholarConnect.API_HostAddress = http://localhost:5008
+
+GET {{ScholarConnect.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
