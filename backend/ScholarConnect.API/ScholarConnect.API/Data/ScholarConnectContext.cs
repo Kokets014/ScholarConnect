@@ -12,5 +12,6 @@ namespace ScholarConnect.API.Data
         // This tells EF Core to create a "Bursaries" table mapping to your SQL table
         public DbSet<Bursary> Bursaries { get; set; }
         public DbSet<Application> Applications { get; set; }
+        public DbSet<Student> Students { get; set; }
     }
 }

@@ -46,6 +46,22 @@
     ]
   },
   {
+    "ContainingType": "ScholarConnect.API.Controllers.StudentsController",
+    "Method": "Login",
+    "RelativePath": "api/Students/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ScholarConnect.API.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ScholarConnect.API.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",

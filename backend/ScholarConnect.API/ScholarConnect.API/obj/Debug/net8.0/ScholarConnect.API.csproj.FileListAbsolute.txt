@@ -144,3 +144,4 @@ C:\Users\koket\Documents\My IT Portfolio\ScholarConnect\backend\ScholarConnect.A
 C:\Users\koket\Documents\My IT Portfolio\ScholarConnect\backend\ScholarConnect.API\ScholarConnect.API\obj\Debug\net8.0\ScholarConnect.API.pdb
 C:\Users\koket\Documents\My IT Portfolio\ScholarConnect\backend\ScholarConnect.API\ScholarConnect.API\obj\Debug\net8.0\ScholarConnect.API.genruntimeconfig.cache
 C:\Users\koket\Documents\My IT Portfolio\ScholarConnect\backend\ScholarConnect.API\ScholarConnect.API\obj\Debug\net8.0\ref\ScholarConnect.API.dll
+C:\Users\koket\Documents\My IT Portfolio\ScholarConnect\backend\ScholarConnect.API\ScholarConnect.API\obj\Debug\net8.0\ScholarConnect.API.sourcelink.json
