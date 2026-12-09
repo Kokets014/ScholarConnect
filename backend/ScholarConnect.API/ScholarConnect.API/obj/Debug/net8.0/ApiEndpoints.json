@@ -26,13 +26,35 @@
     ]
   },
   {
+    "ContainingType": "ScholarConnect.API.Controllers.ApplicationsController",
+    "Method": "GetStudentApplications",
+    "RelativePath": "api/Applications/student/{studentId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "studentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "ScholarConnect.API.Controllers.BursariesController",
     "Method": "GetBursaries",
     "RelativePath": "api/Bursaries",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
-    "Parameters": [],
+    "Parameters": [
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
     "ReturnTypes": [
       {
         "Type": "System.Collections.Generic.IEnumerable\u00601[[ScholarConnect.API.Models.Bursary, ScholarConnect.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
@@ -56,6 +78,22 @@
       {
         "Name": "request",
         "Type": "ScholarConnect.API.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ScholarConnect.API.Controllers.StudentsController",
+    "Method": "Register",
+    "RelativePath": "api/Students/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ScholarConnect.API.Controllers.RegisterRequest",
         "IsRequired": true
       }
     ],

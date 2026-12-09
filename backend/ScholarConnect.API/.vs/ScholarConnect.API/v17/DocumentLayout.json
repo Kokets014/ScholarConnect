@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\controllers\\bursariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\controllers\\bursariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,16 +23,8 @@
       "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\controllers\\applicationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\controllers\\bursariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|solutionrelative:scholarconnect.api\\controllers\\bursariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{753471E9-2B66-4091-B288-1CB33A6087AD}|ScholarConnect.API\\ScholarConnect.API.csproj|c:\\users\\koket\\documents\\my it portfolio\\scholarconnect\\backend\\scholarconnect.api\\scholarconnect.api\\models\\bursary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,20 +62,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "StudentsController.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\StudentsController.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Controllers\\StudentsController.cs",
               "ToolTip": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\StudentsController.cs",
               "RelativeToolTip": "ScholarConnect.API\\Controllers\\StudentsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwEcAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T08:06:08.476Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Models\\Student.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Models\\Student.cs",
@@ -83,25 +83,24 @@
               "RelativeToolTip": "ScholarConnect.API\\Models\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T07:58:42.347Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T07:58:42.347Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "ApplicationsController.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\ApplicationsController.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Controllers\\ApplicationsController.cs",
               "ToolTip": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\ApplicationsController.cs",
               "RelativeToolTip": "ScholarConnect.API\\Controllers\\ApplicationsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABfAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowDIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T12:49:36.032Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Application.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Models\\Application.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Models\\Application.cs",
@@ -113,15 +112,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "BursariesController.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\BursariesController.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Controllers\\BursariesController.cs",
               "ToolTip": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Controllers\\BursariesController.cs",
               "RelativeToolTip": "ScholarConnect.API\\Controllers\\BursariesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T12:39:53.856Z"
+              "WhenOpened": "2026-12-07T12:39:53.856Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -137,7 +137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "ScholarConnectContext.cs",
               "DocumentMoniker": "C:\\Users\\koket\\Documents\\My IT Portfolio\\ScholarConnect\\backend\\ScholarConnect.API\\ScholarConnect.API\\Data\\ScholarConnectContext.cs",
               "RelativeDocumentMoniker": "ScholarConnect.API\\Data\\ScholarConnectContext.cs",
@@ -145,8 +145,7 @@
               "RelativeToolTip": "ScholarConnect.API\\Data\\ScholarConnectContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T12:20:50.51Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T12:20:50.51Z"
             },
             {
               "$type": "Document",

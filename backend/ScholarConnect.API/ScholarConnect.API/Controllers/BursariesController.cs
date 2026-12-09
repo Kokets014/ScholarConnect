@@ -17,12 +17,23 @@ namespace ScholarConnect.API.Controllers
             _context = context;
         }
 
-        // GET: api/bursaries
+        // GET: api/bursaries?search=sasol
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<Bursary>>> GetBursaries()
+        public async Task<ActionResult<IEnumerable<Bursary>>> GetBursaries([FromQuery] string? search)
         {
-            // This translates to: SELECT * FROM Bursary
-            return await _context.Bursaries.ToListAsync();
+            // Start with all bursaries
+            var query = _context.Bursaries.AsQueryable();
+
+            // If the user typed a search term, filter the results
+            if (!string.IsNullOrEmpty(search))
+            {
+                search = search.ToLower();
+                query = query.Where(b => b.BursaryName.ToLower().Contains(search)
+                                      || b.Provider.ToLower().Contains(search)
+                                      || b.Description.ToLower().Contains(search));
+            }
+
+            return await query.ToListAsync();
         }
     }
 }

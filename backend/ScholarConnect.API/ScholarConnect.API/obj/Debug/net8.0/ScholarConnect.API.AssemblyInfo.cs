@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ScholarConnect.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cd0ba60560e123170f69fff51b5214f72974363")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9140a8168b4b12ac7a10e0a2ea5137b932f6ee1e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ScholarConnect.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ScholarConnect.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
