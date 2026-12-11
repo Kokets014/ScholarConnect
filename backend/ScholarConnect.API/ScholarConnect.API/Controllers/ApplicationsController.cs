@@ -17,21 +17,33 @@ namespace ScholarConnect.API.Controllers
         }
 
         // POST: api/applications
+        // POST: api/applications
         [HttpPost]
         public async Task<ActionResult<Application>> SubmitApplication(Application application)
         {
-            // Add the application to the database
+            // 1. Check if the bursary exists
+            var bursary = await _context.Bursaries.FindAsync(application.BursaryID);
+            if (bursary == null)
+            {
+                return NotFound(new { message = "Bursary not found." });
+            }
+
+            // 2. Check if the closing date has passed
+            if (bursary.ClosingDate.Date < DateTime.Now.Date)
+            {
+                return BadRequest(new { message = "The application deadline for this bursary has passed." });
+            }
+
+            // 3. Save the application
             _context.Applications.Add(application);
             await _context.SaveChangesAsync();
 
-            // Return the created application
             return CreatedAtAction(nameof(SubmitApplication), new { id = application.ApplicationID }, application);
         }
-        // GET: api/applications/student/1
+        // GET: api/applications/student
         [HttpGet("student/{studentId}")]
         public async Task<IActionResult> GetStudentApplications(int studentId)
         {
-            // We join the Application table with the Bursary table to get the names
             var applications = await _context.Applications
                 .Where(a => a.StudentID == studentId)
                 .Join(_context.Bursaries,
@@ -43,7 +55,8 @@ namespace ScholarConnect.API.Controllers
                         BursaryName = bursary.BursaryName,
                         Provider = bursary.Provider,
                         ApplicationStatus = app.ApplicationStatus,
-                        ApplicationDate = app.ApplicationDate
+                        ApplicationDate = app.ApplicationDate,
+                        Motivation = app.Motivation 
                     })
                 .ToListAsync();
 

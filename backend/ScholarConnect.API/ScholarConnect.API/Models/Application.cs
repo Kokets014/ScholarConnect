@@ -10,5 +10,7 @@ namespace ScholarConnect.API.Models
         public int BursaryID { get; set; }
         public string ApplicationStatus { get; set; } = "Pending";
         public DateTime ApplicationDate { get; set; } = DateTime.Now;
+
+        public string? Motivation { get; set; }
     }
 }

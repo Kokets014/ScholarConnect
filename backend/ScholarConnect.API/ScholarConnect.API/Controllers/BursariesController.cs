@@ -35,5 +35,30 @@ namespace ScholarConnect.API.Controllers
 
             return await query.ToListAsync();
         }
+        // POST: api/bursaries
+        [HttpPost]
+        public async Task<ActionResult<Bursary>> CreateBursary(Bursary bursary)
+        {
+            _context.Bursaries.Add(bursary);
+            await _context.SaveChangesAsync();
+            return CreatedAtAction(nameof(GetBursaries), new { id = bursary.BursaryID }, bursary);
+        }
+
+        // DELETE: api/bursaries/5
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteBursary(int id)
+        {
+            var bursary = await _context.Bursaries.FindAsync(id);
+            if (bursary == null) return NotFound();
+
+            // Delete linked applications and favourites first (to avoid foreign key errors)
+            var linkedApps = _context.Applications.Where(a => a.BursaryID == id);
+            _context.Applications.RemoveRange(linkedApps);
+
+            _context.Bursaries.Remove(bursary);
+            await _context.SaveChangesAsync();
+
+            return NoContent();
+        }
     }
 }
